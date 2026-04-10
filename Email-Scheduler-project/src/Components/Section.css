@@ -1,0 +1,172 @@
+.user {
+        display: flex;
+    gap: 10px;
+    background: #d8d9dd;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.user img {
+        width: 40px;
+    height: 40px;
+}
+
+.left-sec {
+        width: 100%;
+    display: flex;
+    gap: 10px;
+    /* align-items: center; */
+    justify-content: space-between;
+    margin: 10px 0;
+    flex-direction: column;
+    height: 94vh;
+}
+
+
+/* From Uiverse.io by JaydipPrajapati1910 */ 
+.Btn {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition-duration: .3s;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.199);
+  background-color: rgb(5, 65, 65);
+}
+
+/* plus sign */
+.sign {
+  width: 100%;
+  transition-duration: .3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sign svg {
+  width: 17px;
+}
+
+.sign svg path {
+  fill: white;
+}
+/* text */
+.text {
+  position: absolute;
+  right: 0%;
+  width: 0%;
+  opacity: 0;
+  color: white;
+  font-size: 1.2em;
+  font-weight: 600;
+  transition-duration: .3s;
+}
+/* hover effect on button width */
+.Btn:hover {
+    .sign {
+        display: none;
+    }
+  width: 125px;
+  border-radius: 40px;
+  transition-duration: .3s;
+}
+
+.Btn:hover .sign {
+  width: 30%;
+  transition-duration: .3s;
+  padding-left: 20px;
+}
+/* hover effect button's text */
+.Btn:hover .text {
+  opacity: 1;
+  width: 70%;
+  transition-duration: .3s;
+  padding-right: 10px;
+}
+/* button click effect*/
+.Btn:active {
+  transform: translate(2px ,2px);
+}
+
+.brand-name {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 5px;
+}
+
+.brand-logo {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+.user-email {
+    font-size: 11px;
+    color:var(--light-color);
+}
+.user-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-name {
+    font-size: 18px;
+}
+
+.compose{
+        height: 30px;
+    border: 2px solid var(--light-green);
+    background: white;
+    border-radius: 16px;
+    outline: none;
+    cursor: pointer;
+    color: var(--light-green);
+}
+
+.core {
+    margin-top: 10px;
+    color: var(--light-color);
+}
+
+.core ul>li {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    padding-left: 10px;
+    grid-template-columns: 1fr 3fr 1fr;
+    margin: 8px 0;
+    font-size: 18px;
+    font-weight: 400;
+    border-radius: 10px;
+    padding: 7px;
+    cursor: pointer;
+}
+
+.core ul {
+    padding: 0;
+
+}
+
+.core ul>li img {
+    width: 15px;
+}
+
+.nav-item {
+    font-size: 15px;
+}
+
+.active {
+    background-color: #d8d9dd;
+    transition: all 0.3s ease-in-out;
+}
+.count {
+        font-size: 12px;
+    font-weight: 400;
+    color: var(--light-color);
+}

@@ -12,3 +12,18 @@ body {
   --light-color:#7a7979;
   --light-green:#63a763;
 }
+
+.home {
+  display: grid;
+  grid-template-columns: 1fr 5fr;
+  margin: 0 45px;
+}
+
+a {
+  text-decoration: none;
+}
+
+.app {
+      height: 96vh;
+    width: 96vw;
+}
